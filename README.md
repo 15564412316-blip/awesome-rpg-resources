@@ -27,6 +27,7 @@ Also: *Beware of manticores!*
 * [Cartography Assets](https://www.cartographyassets.com/) ![free] ![paid] - Mapping assets aggregation site. Has sets for various mapping software. Free and paid assets.
 * [The Forgotten Adventures](https://www.forgotten-adventures.net/) ![free] ![paid] - Nice quality assets for your maps.
 * [Bogie's Map Elements](https://dungeonchannel.com/portfolio/bogies-map-elements/) ![free] - Pack with 729 map assets.
+* [VTT Token Studio](https://vtttoken.com/) ![free] ![paid] - Browser-based VTT token creator with 100+ rings/frames and instant transparent PNG/WebP exports for Foundry VTT, Roll20, and Owlbear Rodeo.
 
 ### Random Map Generators
 * [Dojon Random Dungeon Generator](https://donjon.bin.sh/d20/dungeon/) ![free] - Generates random typical d20 dungeons for crawling. Has encounters, doors, traps. Ready to crawl!
